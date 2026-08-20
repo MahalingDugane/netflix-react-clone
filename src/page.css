@@ -1,0 +1,722 @@
+/* =========================
+   PAGES
+========================= */
+
+.page {
+  min-height: calc(100vh - 70px);
+
+  background: #111;
+
+  color: white;
+
+  padding: 60px 70px;
+}
+
+.page h1 {
+  font-size: 40px;
+
+  margin-bottom: 20px;
+}
+
+.page p {
+  color: #aaa;
+
+  font-size: 18px;
+}
+
+
+@media (max-width: 768px) {
+
+  .page {
+    min-height: calc(100vh - 60px);
+
+    padding: 40px 25px;
+  }
+
+  .page h1 {
+    font-size: 30px;
+  }
+
+}
+
+
+/* =========================================
+   HOME SEARCH BAR
+========================================= */
+
+.home-search {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 25px 20px;
+
+  background: #111;
+}
+
+.home-search input {
+  width: 400px;
+  height: 45px;
+
+  padding: 0 16px;
+
+  background: #222;
+  color: white;
+
+  border: 1px solid #555;
+  border-radius: 5px;
+
+  outline: none;
+
+  font-size: 16px;
+
+  transition: 0.3s ease;
+}
+
+.home-search input::placeholder {
+  color: #aaa;
+}
+
+.home-search input:focus {
+  border-color: white;
+
+  background: #292929;
+
+  box-shadow: 0 0 5px rgba(255, 255, 255, 0.2);
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+  .home-search {
+    padding: 20px 15px;
+  }
+
+  .home-search input {
+    width: 100%;
+    max-width: 400px;
+
+    height: 42px;
+
+    font-size: 14px;
+  }
+
+}
+
+
+
+
+/* =====================================================
+   TV SHOWS PAGE
+===================================================== */
+
+.tv-page {
+
+  min-height: 100vh;
+
+  background: #111;
+
+  color: white;
+
+  padding-bottom: 60px;
+}
+
+
+/* Header */
+
+.tv-page-header {
+
+  padding: 50px 70px 20px;
+}
+
+
+.tv-page-header h1 {
+
+  font-size: 42px;
+
+  margin-bottom: 10px;
+}
+
+
+.tv-page-header p {
+
+  color: #aaa;
+
+  font-size: 16px;
+}
+
+
+/* Loading */
+
+.tv-loading {
+
+  min-height: 70vh;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  background: #111;
+
+  color: white;
+}
+
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+  .tv-page-header {
+
+    padding: 35px 20px 10px;
+  }
+
+
+  .tv-page-header h1 {
+
+    font-size: 32px;
+  }
+
+
+  .tv-page-header p {
+
+    font-size: 14px;
+  }
+
+}
+
+
+/* ==============================
+   MOVIES PAGE
+================================ */
+
+.movies-page {
+  min-height: 100vh;
+  background: #111;
+  color: white;
+  padding-bottom: 60px;
+}
+
+
+/* ==============================
+   HEADER
+================================ */
+
+.movies-header {
+  padding: 60px 5% 20px;
+}
+
+.movies-header h1 {
+  font-size: 56px;
+  margin: 0 0 15px;
+}
+
+.movies-header p {
+  color: #aaa;
+  font-size: 22px;
+  margin: 0;
+}
+
+
+/* ==============================
+   MOVIE SECTION
+================================ */
+
+.movie-section {
+  padding: 30px 5%;
+}
+
+.movie-section h2 {
+  font-size: 32px;
+  margin-bottom: 25px;
+}
+/* ==============================
+   MY LIST PAGE
+================================ */
+
+.my-list-page {
+  min-height: 100vh;
+
+  background: #111;
+
+  color: white;
+
+  padding-bottom: 80px;
+}
+
+
+/* ==============================
+   HEADER
+================================ */
+
+.my-list-header {
+  padding: 60px 5% 20px;
+}
+
+
+.my-list-header h1 {
+  font-size: 55px;
+
+  margin: 0 0 15px;
+}
+
+
+.my-list-header p {
+  color: #aaa;
+
+  font-size: 20px;
+
+  margin: 0;
+}
+
+
+/* ==============================
+   MY LIST CARD
+================================ */
+
+.my-list-card {
+  flex: 0 0 220px;
+
+  position: relative;
+}
+
+
+/* ==============================
+   REMOVE BUTTON
+================================ */
+
+.remove-list-button {
+  width: 100%;
+
+  margin-top: 10px;
+
+  padding: 10px;
+
+  border: none;
+
+  border-radius: 5px;
+
+  background: #333;
+
+  color: white;
+
+  font-size: 14px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+
+.remove-list-button:hover {
+  background: #e50914;
+}
+
+
+/* ==============================
+   EMPTY LIST
+================================ */
+
+.empty-my-list {
+  min-height: 400px;
+
+  display: flex;
+
+  flex-direction: column;
+
+  justify-content: center;
+
+  align-items: center;
+
+  text-align: center;
+}
+
+
+.empty-my-list h2 {
+  font-size: 32px;
+
+  margin-bottom: 10px;
+}
+
+
+.empty-my-list p {
+  color: #999;
+
+  font-size: 17px;
+}
+
+
+/* ==============================
+   MOBILE
+================================ */
+
+@media (max-width: 768px) {
+
+  .my-list-header {
+    padding: 40px 20px 10px;
+  }
+
+
+  .my-list-header h1 {
+    font-size: 40px;
+  }
+
+
+  .my-list-header p {
+    font-size: 16px;
+  }
+
+
+  .my-list-card {
+    flex: 0 0 150px;
+  }
+
+}
+
+/* =====================================
+   AUTH PAGE
+===================================== */
+
+.auth-page {
+  min-height: calc(100vh - 80px);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 40px 20px;
+
+  background:
+    linear-gradient(
+      rgba(0, 0, 0, 0.72),
+      rgba(0, 0, 0, 0.88)
+    ),
+    #111;
+}
+
+
+/* =====================================
+   AUTH CARD
+===================================== */
+
+.auth-card {
+  width: 100%;
+  max-width: 420px;
+
+  padding: 45px;
+
+  background: rgba(20, 20, 20, 0.96);
+
+  border-radius: 8px;
+
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.5);
+}
+
+
+.auth-card h1 {
+  margin: 0 0 10px;
+
+  color: white;
+
+  font-size: 32px;
+}
+
+
+.auth-subtitle {
+  margin-bottom: 30px;
+
+  color: #aaa;
+
+  font-size: 15px;
+}
+
+
+/* =====================================
+   FORM
+===================================== */
+
+.auth-card form {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 16px;
+}
+
+
+.auth-card input {
+  width: 100%;
+
+  box-sizing: border-box;
+
+  padding: 16px;
+
+  border: 1px solid #555;
+
+  border-radius: 5px;
+
+  outline: none;
+
+  background: #333;
+
+  color: white;
+
+  font-size: 15px;
+}
+
+
+.auth-card input::placeholder {
+  color: #aaa;
+}
+
+
+.auth-card input:focus {
+  border-color: #e50914;
+}
+
+
+/* =====================================
+   BUTTON
+===================================== */
+
+.auth-card button {
+  width: 100%;
+
+  padding: 15px;
+
+  border: none;
+
+  border-radius: 5px;
+
+  background: #e50914;
+
+  color: white;
+
+  font-size: 17px;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.25s;
+}
+
+
+.auth-card button:hover {
+  background: #f40612;
+
+  transform: translateY(-1px);
+}
+
+
+/* =====================================
+   ERROR
+===================================== */
+
+.auth-error {
+  margin-bottom: 18px;
+
+  padding: 12px;
+
+  border-radius: 5px;
+
+  background: rgba(229, 9, 20, 0.15);
+
+  color: #ff6b6b;
+
+  font-size: 14px;
+}
+
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.auth-footer {
+  margin-top: 25px;
+
+  color: #888;
+
+  font-size: 14px;
+}
+
+
+.auth-footer a {
+  color: white;
+
+  font-weight: 600;
+
+  text-decoration: none;
+}
+
+
+.auth-footer a:hover {
+  text-decoration: underline;
+}
+
+
+/* =====================================
+   MOBILE
+===================================== */
+
+@media (max-width: 600px) {
+
+  .auth-page {
+    padding: 20px;
+  }
+
+  .auth-card {
+    padding: 30px 22px;
+  }
+
+  .auth-card h1 {
+    font-size: 28px;
+  }
+
+}
+
+
+
+
+
+
+
+
+/* =================================
+   FOOTER
+================================= */
+
+.footer {
+  background: #111;
+  color: #aaa;
+  margin-top: 80px;
+  border-top: 1px solid #222;
+}
+
+.footer-container {
+  max-width: 1400px;
+  margin: auto;
+  padding: 60px 50px 25px;
+}
+
+
+/* =================================
+   LOGO
+================================= */
+
+.footer-logo {
+  color: #e50914;
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  margin-bottom: 45px;
+}
+
+
+/* =================================
+   FOOTER LINKS
+================================= */
+
+.footer-links {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+}
+
+.footer-column {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.footer-column h4 {
+  color: #fff;
+  font-size: 17px;
+  margin-bottom: 8px;
+}
+
+.footer-column a {
+  color: #999;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.footer-column a:hover {
+  color: #fff;
+  transform: translateX(4px);
+}
+
+
+/* =================================
+   BOTTOM
+================================= */
+
+.footer-bottom {
+  border-top: 1px solid #292929;
+  margin-top: 50px;
+  padding-top: 25px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  font-size: 13px;
+  color: #666;
+}
+
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (max-width: 768px) {
+
+  .footer-container {
+    padding: 45px 25px 20px;
+  }
+
+  .footer-logo {
+    font-size: 28px;
+    margin-bottom: 35px;
+  }
+
+  .footer-links {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px 20px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    line-height: 1.5;
+  }
+
+}
+
+
+/* =================================
+   SMALL MOBILE
+================================= */
+
+@media (max-width: 480px) {
+
+  .footer-links {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footer-column a {
+    font-size: 13px;
+  }
+
+}
+

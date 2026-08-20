@@ -1,0 +1,40 @@
+/* =========================
+   PAGES
+========================= */
+
+.page {
+  min-height: calc(100vh - 70px);
+
+  background: #111;
+
+  color: white;
+
+  padding: 60px 70px;
+}
+
+.page h1 {
+  font-size: 40px;
+
+  margin-bottom: 20px;
+}
+
+.page p {
+  color: #aaa;
+
+  font-size: 18px;
+}
+
+
+@media (max-width: 768px) {
+
+  .page {
+    min-height: calc(100vh - 60px);
+
+    padding: 40px 25px;
+  }
+
+  .page h1 {
+    font-size: 30px;
+  }
+
+}
